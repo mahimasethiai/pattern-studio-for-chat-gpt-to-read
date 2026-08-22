@@ -1,0 +1,10 @@
+{
+  "name": "Pattern Studio",
+  "short_name": "Patterns",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F3EE",
+  "theme_color": "#31503E",
+  "description": "Digitize garment patterns from photos, nest them on fabric, print at true scale.",
+  "icons": []
+}

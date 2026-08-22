@@ -1,0 +1,27 @@
+{
+  "name": "pattern-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node test/run.mjs",
+    "test:browser": "npm run build && node test/run.mjs --browser",
+    "test:browser:setup": "puppeteer browsers install chrome"
+  },
+  "dependencies": {
+    "idb-keyval": "^6.2.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "pngjs": "^7.0.0",
+    "vite": "^5.4.8"
+  },
+  "optionalDependencies": {
+    "puppeteer": "^25.7.0"
+  }
+}
